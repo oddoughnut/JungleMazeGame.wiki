@@ -1,0 +1,1 @@
+![](file:///C:/Users/Leonidas%20Gowrie/Downloads/Adobe%20Express%20-%20file.png)
