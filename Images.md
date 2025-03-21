@@ -6,4 +6,5 @@
 
 ### **Doors**
 
-![Remove background project](https://github.com/user-attachments/assets/4c5c9c94-9fab-49ae-af70-7922fad31c66)
+![Remove background project](https://github.com/user-attachments/assets/1a28e5bd-911f-481d-b909-1d8abc7168cd)
+
