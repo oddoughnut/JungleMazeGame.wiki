@@ -6,5 +6,4 @@
 
 ### **Doors**
 
-[![Remove background project](https://github.com/user-attachments/assets/1a28e5bd-911f-481d-b909-1d8abc7168cd)](https://opengameart.org/sites/default/files/styles/medium/public/lpc-doors-animated-1_0.png)
-
+https://opengameart.org/sites/default/files/styles/medium/public/lpc-doors-animated-1_0.png
