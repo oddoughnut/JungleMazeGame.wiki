@@ -8,3 +8,8 @@
 
 ![image_2025-03-23_195644186](https://github.com/user-attachments/assets/f85c12ad-833f-47f1-afe4-12d7c7c1b0f5)
 
+### **Walls**
+
+![JUNGLEWALL](https://github.com/user-attachments/assets/5d908f3a-d6fe-4e39-8789-839ed1273e30)
+
+
