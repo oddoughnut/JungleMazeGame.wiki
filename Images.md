@@ -23,3 +23,4 @@
 ### **Character**
 
 ![guy](https://github.com/user-attachments/assets/e6357a04-ea80-40d5-b2d8-fa751abd375f)
+![sheet](https://github.com/user-attachments/assets/6b270428-2bcc-43dd-840e-e4e7a1237298)
