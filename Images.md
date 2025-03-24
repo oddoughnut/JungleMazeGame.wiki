@@ -7,6 +7,8 @@
 ### **Doors**
 
 ![image_2025-03-23_195644186](https://github.com/user-attachments/assets/f85c12ad-833f-47f1-afe4-12d7c7c1b0f5)
+![spr_wood_texture_0](https://github.com/user-attachments/assets/bd31a5b7-bb93-4e80-91f6-d7cc0d478257)
+
 
 ### **Walls**
 
@@ -17,4 +19,3 @@
 
 ![brick-moss-subsea](https://github.com/user-attachments/assets/a1f8a7b5-7d39-4302-a888-78f6a9ee4086)
 ![brickfloor_lrg](https://github.com/user-attachments/assets/7c8f85d9-f597-4e4f-a495-dbfb2a324d5d)
-
