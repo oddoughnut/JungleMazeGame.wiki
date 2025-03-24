@@ -11,5 +11,6 @@
 ### **Walls**
 
 ![JUNGLEWALL](https://github.com/user-attachments/assets/5d908f3a-d6fe-4e39-8789-839ed1273e30)
+![00](https://github.com/user-attachments/assets/ca2be8b6-7858-4006-bbb4-96486a8d78a5)
 
 
